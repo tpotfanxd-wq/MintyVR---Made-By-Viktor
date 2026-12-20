@@ -1,16 +1,5 @@
 # MintyVR Made By Viktor
 
-
-
-.--------.
-    /  .----.  \
-   |  | VR |  |
-    \  '----'  /
-     '--------'
-
-  M I N T Y V R
-  Your phone, your VR.
-
 🥽 MintyVR
 
 A little VR project made for Android devices.
